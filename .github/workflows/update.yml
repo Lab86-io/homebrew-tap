@@ -1,0 +1,25 @@
+# Takes the formula from the latest axs release.
+name: update
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: |
+          gh release download -R Lab86-io/axs -p axs.rb -D Formula --clobber
+          git add Formula/axs.rb
+          if git diff --cached --quiet; then echo "Nothing new."; exit; fi
+          version=$(sed -n 's/^  version "\(.*\)"/\1/p' Formula/axs.rb)
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "axs $version"
+          git push
+        env:
+          GH_TOKEN: ${{ github.token }}
