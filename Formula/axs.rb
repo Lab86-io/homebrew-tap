@@ -1,28 +1,28 @@
 class Axs < Formula
   desc "Remote shell for people and agents that survives a lost connection"
   homepage "https://github.com/Lab86-io/axs"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Lab86-io/axs/releases/download/v0.5.1/axs-darwin-arm64"
-      sha256 "e3a9b89fbdfe17bb41140d16d4a1513db9408f4d2b534456427eec0f00972055"
+      url "https://github.com/Lab86-io/axs/releases/download/v0.5.2/axs-darwin-arm64"
+      sha256 "558b558fb98a9396b69065d8cc4afe86e883448397201e51e80c3044bc2aad97"
     end
     on_intel do
-      url "https://github.com/Lab86-io/axs/releases/download/v0.5.1/axs-darwin-amd64"
-      sha256 "e8b5074fca41bcf4a1f90e9ab6840a6a9d22d6b30b566cb636388b5e97d8c579"
+      url "https://github.com/Lab86-io/axs/releases/download/v0.5.2/axs-darwin-amd64"
+      sha256 "d154b47f97f5bdb6896d0e2c536898e53a99bcd5ced5d0e4e42c1e682058c9b2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Lab86-io/axs/releases/download/v0.5.1/axs-linux-arm64"
-      sha256 "a0838595847e21bd2f537c5f982f2ae93421ddde6b7ada2961a6b54936e99ef1"
+      url "https://github.com/Lab86-io/axs/releases/download/v0.5.2/axs-linux-arm64"
+      sha256 "303def0d84221988586f37ec93f44687c847a2aeaab5b7b18d197b1dcdd92816"
     end
     on_intel do
-      url "https://github.com/Lab86-io/axs/releases/download/v0.5.1/axs-linux-amd64"
-      sha256 "8245cd067a0b670372ab28dc757e53f75ce005c1e9a610cb5f4c11384a6ab890"
+      url "https://github.com/Lab86-io/axs/releases/download/v0.5.2/axs-linux-amd64"
+      sha256 "72335427953aefe23bbd274e9610621e3d4dc48f5856c74589e67d01b595b310"
     end
   end
 
